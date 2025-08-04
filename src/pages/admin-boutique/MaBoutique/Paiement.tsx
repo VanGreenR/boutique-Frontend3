@@ -1,0 +1,18 @@
+import React from 'react';
+
+export const Paiement: React.FC = () => {
+  return (
+    <div className="max-w-7xl mx-auto">
+      <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-8">
+        <div className="text-center">
+          <h1 className="text-3xl font-bold text-gray-900 dark:text-white mb-4">
+            Bienvenue dans Gestion Paiement
+          </h1>
+          <p className="text-gray-600 dark:text-gray-300">
+            Cette page sera développée prochainement avec la gestion de vos modes de paiement.
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+};
